@@ -1,0 +1,2 @@
+# iCalendar impose des fins de ligne CRLF : git ne doit pas les convertir.
+*.ics -text

@@ -1,0 +1,396 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//calendriers-sport//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Judo - grands tournois
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ijf-3131@calendriers-sport
+DTSTAMP:20260216T123027Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260209
+SUMMARY:🥋 Paris Grand Slam 2026
+LOCATION:Paris\, France
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3131
+URL:https://www.ijf.org/competition/3131
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3132@calendriers-sport
+DTSTAMP:20260311T140027Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260302
+SUMMARY:🥋 OTP Group Tashkent Grand Slam 2026
+LOCATION:Tashkent\, Uzbekistan
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3132
+URL:https://www.ijf.org/competition/3132
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3135@calendriers-sport
+DTSTAMP:20260401T111120Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260309
+SUMMARY:🥋 Grand Prix Upper Austria 2026
+LOCATION:Linz\, Austria
+DESCRIPTION:Grand Prix\nhttps://www.ijf.org/competition/3135
+URL:https://www.ijf.org/competition/3135
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3134@calendriers-sport
+DTSTAMP:20260409T114953Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260323
+SUMMARY:🥋 Tbilisi Grand Slam 2026
+LOCATION:Tbilisi\, Georgia
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3134
+URL:https://www.ijf.org/competition/3134
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3163@calendriers-sport
+DTSTAMP:20260428T141538Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260420
+SUMMARY:🇪🇺 European Senior Championships 2026 Individuals
+LOCATION:Tbilisi\, Georgia
+DESCRIPTION:European Championships\nhttps://www.ijf.org/competition/3163
+URL:https://www.ijf.org/competition/3163
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3138@calendriers-sport
+DTSTAMP:20260519T092911Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260504
+SUMMARY:🥋 Dushanbe Grand Slam 2026
+LOCATION:Dushanbe\, Tajikistan
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3138
+URL:https://www.ijf.org/competition/3138
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3139@calendriers-sport
+DTSTAMP:20260618T133140Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260511
+SUMMARY:🥋 Qazaqstan Barysy Grand Slam 2026
+LOCATION:Astana\, Kazakhstan
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3139
+URL:https://www.ijf.org/competition/3139
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3149@calendriers-sport
+DTSTAMP:20260710T193030Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260622
+SUMMARY:🥋 Ulaanbaatar Grand Slam 2026
+LOCATION:Ulaanbaatar\, Mongolia
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3149
+URL:https://www.ijf.org/competition/3149
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3204@calendriers-sport
+DTSTAMP:20260717T163316Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260629
+SUMMARY:🥋 Qingdao Grand Prix 2026
+LOCATION:Qingdao\, People's Republic of China
+DESCRIPTION:Grand Prix\nhttps://www.ijf.org/competition/3204
+URL:https://www.ijf.org/competition/3204
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3205@calendriers-sport
+DTSTAMP:20260908T084337Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260817
+SUMMARY:🥋 Lima Grand Prix 2026
+LOCATION:Lima\, Peru
+DESCRIPTION:Grand Prix\nhttps://www.ijf.org/competition/3205
+URL:https://www.ijf.org/competition/3205
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3225@calendriers-sport
+DTSTAMP:20260908T084130Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+SUMMARY:🥋 Ecole Mont-Olivet Lausanne Grand Slam 2026 - Switzerland
+LOCATION:Lausanne\, Switzerland
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3225
+URL:https://www.ijf.org/competition/3225
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3155@calendriers-sport
+DTSTAMP:20260927T173514Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+SUMMARY:🥋 Hungary Grand Slam 2026
+LOCATION:Budapest\, Hungary
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3155
+URL:https://www.ijf.org/competition/3155
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3151@calendriers-sport
+DTSTAMP:20261017T152216Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261011
+SUMMARY:🌍 Baku World Senior Championships 2026 Individuals
+LOCATION:Baku\, Azerbaijan
+DESCRIPTION:World Championships\nhttps://www.ijf.org/competition/3151
+URL:https://www.ijf.org/competition/3151
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3153@calendriers-sport
+DTSTAMP:20261102T184541Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:🌍 Baku World Senior Championships 2026 Mixed Teams
+LOCATION:Baku\, Azerbaijan
+DESCRIPTION:Mixed Teams World Championships\nhttps://www.ijf.org/competitio
+ n/3153
+URL:https://www.ijf.org/competition/3153
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3157@calendriers-sport
+DTSTAMP:20261106T171245Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261101
+SUMMARY:🥋 Abu Dhabi Grand Slam 2026
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3157
+URL:https://www.ijf.org/competition/3157
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3159@calendriers-sport
+DTSTAMP:20261128T130847Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261116
+SUMMARY:🥋 Zagreb Grand Prix 2026
+LOCATION:Zagreb\, Croatia
+DESCRIPTION:Grand Prix\nhttps://www.ijf.org/competition/3159
+URL:https://www.ijf.org/competition/3159
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3160@calendriers-sport
+DTSTAMP:20261215T143926Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:🥋 Tokyo Grand Slam 2026
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3160
+URL:https://www.ijf.org/competition/3160
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3343@calendriers-sport
+DTSTAMP:20261219T102739Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:🥋 Dushanbe World Judo Masters 2026
+LOCATION:Dushanbe\, Tajikistan
+DESCRIPTION:Masters\nhttps://www.ijf.org/competition/3343
+URL:https://www.ijf.org/competition/3343
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3376@calendriers-sport
+DTSTAMP:20261202T141240Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:🥋 Paris Grand Slam 2027
+LOCATION:Paris\, France
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3376
+URL:https://www.ijf.org/competition/3376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3378@calendriers-sport
+DTSTAMP:20261201T091752Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:🥋 Baku Grand Slam 2027
+LOCATION:Baku\, Azerbaijan
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3378
+URL:https://www.ijf.org/competition/3378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3377@calendriers-sport
+DTSTAMP:20260913T134621Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:🥋 Tashkent Grand Slam 2027
+LOCATION:Tashkent\, Uzbekistan
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3377
+URL:https://www.ijf.org/competition/3377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3379@calendriers-sport
+DTSTAMP:20260915T085305Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:🥋 Grand Prix Upper Austria 2027
+LOCATION:Linz\, Austria
+DESCRIPTION:Grand Prix\nhttps://www.ijf.org/competition/3379
+URL:https://www.ijf.org/competition/3379
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3380@calendriers-sport
+DTSTAMP:20260915T085726Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:🥋 Tbilisi Grand Slam 2027
+LOCATION:Tbilisi\, Georgia
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3380
+URL:https://www.ijf.org/competition/3380
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3404@calendriers-sport
+DTSTAMP:20260928T102522Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:🇪🇺 European Senior Championships 2027 Individuals
+LOCATION:Apeldoorn\, Netherlands
+DESCRIPTION:European Championships\nhttps://www.ijf.org/competition/3404
+URL:https://www.ijf.org/competition/3404
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3381@calendriers-sport
+DTSTAMP:20260915T090109Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:🥋 Dushanbe Grand Slam 2027
+LOCATION:Dushanbe\, Tajikistan
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3381
+URL:https://www.ijf.org/competition/3381
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3390@calendriers-sport
+DTSTAMP:20260915T094252Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270614
+SUMMARY:🌍 Astana World Senior Championships 2027 Individuals
+LOCATION:Astana\, Kazakhstan
+DESCRIPTION:World Championships\nhttps://www.ijf.org/competition/3390
+URL:https://www.ijf.org/competition/3390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3391@calendriers-sport
+DTSTAMP:20260928T104002Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:🌍 Astana World Senior Championships 2027 - Mixed Teams
+LOCATION:Astana\, Kazakhstan
+DESCRIPTION:Mixed Teams World Championships\nhttps://www.ijf.org/competitio
+ n/3391
+URL:https://www.ijf.org/competition/3391
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3382@calendriers-sport
+DTSTAMP:20260915T090443Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:🥋 Ulaanbaatar Grand Slam 2027
+LOCATION:Ulaanbaatar\, Mongolia
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3382
+URL:https://www.ijf.org/competition/3382
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3383@calendriers-sport
+DTSTAMP:20260915T090736Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:🥋 Qingdao Grand Prix 2027
+LOCATION:Qingdao\, People's Republic of China
+DESCRIPTION:Grand Prix\nhttps://www.ijf.org/competition/3383
+URL:https://www.ijf.org/competition/3383
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3384@calendriers-sport
+DTSTAMP:20260928T145110Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:🥋 Lausanne Grand Slam 2027
+LOCATION:Lausanne\, Switzerland
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3384
+URL:https://www.ijf.org/competition/3384
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3386@calendriers-sport
+DTSTAMP:20260915T091704Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:🥋 Lima Grand Prix 2027
+LOCATION:Lima\, Peru
+DESCRIPTION:Grand Prix\nhttps://www.ijf.org/competition/3386
+URL:https://www.ijf.org/competition/3386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3385@calendriers-sport
+DTSTAMP:20260915T091413Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:🥋 Hungary Grand Slam 2027
+LOCATION:Budapest\, Hungary
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3385
+URL:https://www.ijf.org/competition/3385
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3387@calendriers-sport
+DTSTAMP:20260915T092104Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:🥋 Abu Dhabi Grand Slam 2027
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3387
+URL:https://www.ijf.org/competition/3387
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3388@calendriers-sport
+DTSTAMP:20260915T092747Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:🥋 Zagreb Grand Prix 2027
+LOCATION:Zagreb\, Croatia
+DESCRIPTION:Grand Prix\nhttps://www.ijf.org/competition/3388
+URL:https://www.ijf.org/competition/3388
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3389@calendriers-sport
+DTSTAMP:20260915T093056Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271206
+SUMMARY:🥋 Tokyo Grand Slam 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3389
+URL:https://www.ijf.org/competition/3389
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,54 @@
+name: Mise à jour des calendriers
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "calendriers/**"
+      - "generer.py"
+      - ".github/workflows/maj.yml"
+
+permissions:
+  contents: write
+
+concurrency: maj
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # l'état actuel de la branche, même si ce lancement a attendu son tour
+
+      - name: Générer les calendriers
+        id: generer
+        continue-on-error: true # les flux réussis sont publiés même si un autre échoue
+        run: python3 generer.py
+
+      # Ce fichier change une fois par mois : GitHub suspend les tâches planifiées
+      # des dépôts publics restés 60 jours sans activité.
+      - name: Noter le mois de la dernière vérification
+        run: date -u +%Y-%m > derniere-verification.txt
+
+      - name: Publier s'il y a du nouveau
+        run: |
+          git add -- *.ics derniere-verification.txt
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mise à jour des calendriers"
+          git push
+
+      - name: Signaler l'échec d'un flux
+        if: steps.generer.outcome == 'failure'
+        run: |
+          echo "::error::Au moins un flux a échoué, voir l'étape « Générer les calendriers »."
+          exit 1
