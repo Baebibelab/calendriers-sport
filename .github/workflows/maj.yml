@@ -28,6 +28,8 @@ jobs:
       - name: Générer les calendriers
         id: generer
         continue-on-error: true # les flux réussis sont publiés même si un autre échoue
+        env:
+          STARTGG_TOKEN: ${{ secrets.STARTGG_TOKEN }}
         run: python3 generer.py
 
       # Ce fichier change une fois par mois : GitHub suspend les tâches planifiées

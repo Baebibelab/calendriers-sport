@@ -5,6 +5,7 @@ Des calendriers `.ics` auxquels s'abonner depuis un iPhone ou un Mac. GitHub Act
 | Calendrier | Contenu | Lien d'abonnement |
 |---|---|---|
 | Judo | Grand Slams, Grands Prix, Masters, championnats d'Europe et du monde, Jeux olympiques (seniors) | `https://raw.githubusercontent.com/Baebibelab/calendriers-sport/main/judo.ics` |
+| Smash Ultimate | Majors en présentiel : 300 inscrits ou plus, et les grandes séries dès leur annonce | `https://raw.githubusercontent.com/Baebibelab/calendriers-sport/main/smash-ultimate.ics` |
 
 ## S'abonner
 
@@ -14,18 +15,40 @@ Des calendriers `.ics` auxquels s'abonner depuis un iPhone ou un Mac. GitHub Act
 
 ## Changer les filtres
 
-Les réglages sont en haut de `calendriers/judo.py` : niveaux gardés (`NIVEAUX`, `NIVEAUX_EQUIPES`) et noms écartés (`EXCLUS`). Une fois la modification poussée sur `main`, le calendrier se régénère tout seul.
+Les réglages sont en haut de chaque fichier :
 
-L'année en cours et la suivante sont calculées à chaque exécution : rien à changer d'une saison à l'autre.
+- `calendriers/judo.py` : niveaux gardés (`NIVEAUX`, `NIVEAUX_EQUIPES`) et noms écartés (`EXCLUS`) ;
+- `calendriers/smash.py` : nombre d'inscrits (`MIN_INSCRITS`), grandes séries (`SERIES`) et fenêtre de dates.
+
+Une fois la modification poussée sur `main`, les calendriers se régénèrent tout seuls.
+
+Les années sont calculées à chaque exécution : rien à changer d'une saison à l'autre.
+
+## Renouveler le jeton start.gg, une fois par an
+
+Le calendrier Smash a besoin d'un jeton, qui expire au bout d'un an. Quand il expire, GitHub envoie un mail d'échec et l'ancien calendrier reste en ligne ; le judo continue de se mettre à jour.
+
+1. Créer un jeton sur <https://start.gg/admin/profile/developer>.
+2. L'enregistrer, en le collant quand la commande le demande :
+
+   ```bash
+   gh secret set STARTGG_TOKEN -R Baebibelab/calendriers-sport
+   ```
+
+3. Relancer la mise à jour :
+
+   ```bash
+   gh workflow run maj.yml -R Baebibelab/calendriers-sport
+   ```
 
 ## Lancer à la main
 
 ```bash
 python3 generer.py        # tous les flux
-python3 generer.py judo   # un seul
+python3 generer.py judo   # un seul : judo ou smash
 ```
 
-Python 3 suffit, sans rien installer. Si une source est en panne, l'ancien fichier est conservé. Sur Mac, en cas d'erreur `CERTIFICATE_VERIFY_FAILED`, placer `SSL_CERT_FILE=/etc/ssl/cert.pem` devant la commande.
+Python 3.9 ou plus récent suffit, sans rien installer. Le flux Smash lit le jeton dans la variable d'environnement `STARTGG_TOKEN`. Si une source est en panne, l'ancien fichier est conservé. Sur Mac, en cas d'erreur `CERTIFICATE_VERIFY_FAILED`, placer `SSL_CERT_FILE=/etc/ssl/cert.pem` devant la commande.
 
 Les tests n'appellent pas le réseau :
 
@@ -40,4 +63,4 @@ uv run --with pytest --with icalendar pytest
 
 ## Sources
 
-Projet personnel, sans lien officiel avec les organisateurs. Les données viennent de l'[IJF](https://www.ijf.org). Le calendrier de judo s'inspire de [lancew/ijf_ical](https://github.com/lancew/ijf_ical).
+Projet personnel, sans lien officiel avec les organisateurs. Les données viennent de l'[IJF](https://www.ijf.org) et de [start.gg](https://www.start.gg). Le calendrier de judo s'inspire de [lancew/ijf_ical](https://github.com/lancew/ijf_ical).

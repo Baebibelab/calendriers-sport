@@ -1,4 +1,4 @@
-"""Génère les calendriers : python generer.py [judo] ...
+"""Génère les calendriers : python generer.py [judo|smash]
 
 Sans argument, tous les flux sont générés. Un flux en échec garde son ancien
 fichier et n'empêche pas les autres ; le code de sortie vaut alors 1.
@@ -8,11 +8,12 @@ import os
 import sys
 from pathlib import Path
 
-from calendriers import ics, judo
+from calendriers import ics, judo, smash
 
 RACINE = Path(__file__).resolve().parent
 FLUX = {
     "judo": (judo, "judo.ics"),
+    "smash": (smash, "smash-ultimate.ics"),
 }
 
 
