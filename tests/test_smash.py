@@ -79,6 +79,8 @@ DEUX_JOURS = {"debut": "2027-02-13T10:00:00-08:00", "fin": "2027-02-14T22:00:00-
 @pytest.mark.parametrize("cas, garde", [
     (tournoi("Tournoi inconnu", 300), True),
     (tournoi("Tournoi inconnu", 299, **DEUX_JOURS), False),
+    (tournoi("Official SSBU ALTS Tournament", 700, city=None, addrState=None), False),
+    (tournoi("Genesis X5", 0, city=None, addrState=None, countryCode=None, **DEUX_JOURS), True),
     (tournoi("Genesis X4", 0, **DEUX_JOURS), True),
     (tournoi("Genesis X4", None, **DEUX_JOURS), True),
     (tournoi("The Colossel 2027", 0, **DEUX_JOURS), True),
@@ -123,6 +125,11 @@ def test_un_gros_evenement_en_ligne_ne_fait_pas_un_major():
 ])
 def test_jours_dans_le_fuseau_du_tournoi(cas, attendu):
     assert tuple(d.strftime("%m-%d") for d in smash.dates(cas)) == attendu
+
+
+def test_major_annonce_sans_lieu():
+    sans_lieu = tournoi("Genesis X5", city=None, addrState=None, countryCode=None)
+    assert smash.evenement(sans_lieu).lieu == "Lieu à confirmer"
 
 
 def test_le_nombre_d_inscrits_ne_change_pas_le_fichier():

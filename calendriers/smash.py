@@ -16,7 +16,8 @@ from .ics import Evenement
 
 # --- Filtres, à modifier ici -------------------------------------------------
 
-# Un tournoi en présentiel est gardé dès qu'un de ses événements Ultimate atteint ce seuil.
+# Un tournoi en présentiel est gardé dès qu'un de ses événements Ultimate atteint ce seuil,
+# à condition d'indiquer une ville : sans elle, c'est un essai ou un faux tournoi.
 MIN_INSCRITS = 300
 
 # Les tournois dont le nom commence par une de ces séries sont gardés plus tôt, avant que les
@@ -156,7 +157,7 @@ def garder(tournoi):
     if not sur_place:
         return False
     inscrits = max(sur_place)
-    if inscrits >= MIN_INSCRITS:
+    if inscrits >= MIN_INSCRITS and tournoi["city"]:
         return True
     nom = tournoi["name"].strip().replace("\u2019", "'")
     debut, fin = dates(tournoi)
@@ -171,7 +172,8 @@ def evenement(tournoi):
         titre="🎮 " + " ".join(tournoi["name"].split()),
         debut=debut,
         fin=fin,
-        lieu=", ".join(tournoi[c] for c in ("city", "addrState", "countryCode") if tournoi[c]),
+        lieu=", ".join(tournoi[c] for c in ("city", "addrState", "countryCode") if tournoi[c])
+        or "Lieu à confirmer",
         # Pas de nombre d'inscrits : il change tous les jours.
         description="Super Smash Bros. Ultimate\n" + url,
         url=url,
