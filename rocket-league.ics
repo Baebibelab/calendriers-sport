@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//calendriers-sport//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rocket League - grands tournois
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:blast-rlcs-major-1-2026@calendriers-sport
+DTSTAMP:20250914T182307Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260223
+SUMMARY:🚀 RLCS Boston Major 1 2026
+LOCATION:Boston\, USA
+DESCRIPTION:Rocket League\nhttps://rocketleague.blast.tv/tournaments/rlcs-m
+ ajor-1-2026
+URL:https://rocketleague.blast.tv/tournaments/rlcs-major-1-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blast-rlcs-paris-major-2-2026@calendriers-sport
+DTSTAMP:20250914T181435Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260525
+SUMMARY:🚀 RLCS Paris Major 2026
+LOCATION:Paris La Défense Arena\, France
+DESCRIPTION:Rocket League\nhttps://rocketleague.blast.tv/tournaments/rlcs-p
+ aris-major-2-2026
+URL:https://rocketleague.blast.tv/tournaments/rlcs-paris-major-2-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blast-esports-world-cup-2026@calendriers-sport
+DTSTAMP:20260217T191802Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260817
+SUMMARY:🚀 Esports World Cup 2026
+LOCATION:Paris\, France
+DESCRIPTION:Rocket League\nhttps://rocketleague.blast.tv/tournaments/esport
+ s-world-cup-2026
+URL:https://rocketleague.blast.tv/tournaments/esports-world-cup-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blast-rlcs-world-championship-2026@calendriers-sport
+DTSTAMP:20250914T183610Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260921
+SUMMARY:🚀 RLCS World Championship 2026
+LOCATION:Fort Worth\, Texas
+DESCRIPTION:Rocket League\nhttps://rocketleague.blast.tv/tournaments/rlcs-w
+ orld-championship-2026
+URL:https://rocketleague.blast.tv/tournaments/rlcs-world-championship-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blast-rlcs-club-championship-kick-off-2027@calendriers-sport
+DTSTAMP:20261012T131950Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261214
+SUMMARY:🚀 RLCS Club Championship Kick-Off 2027
+LOCATION:Copperbox Arena\, London
+DESCRIPTION:Rocket League\nhttps://rocketleague.blast.tv/tournaments/rlcs-c
+ lub-championship-kick-off-2027
+URL:https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-o
+ ff-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
