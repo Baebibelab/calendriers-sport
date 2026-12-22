@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//calendriers-sport//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Smash Ultimate - majors
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:startgg-918666@calendriers-sport
+DTSTAMP:20260602T120619Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:🎮 Official SSBU ALTS Tournament
+LOCATION:US
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/off
+ icial-ssbu-alts-tournament
+URL:https://www.start.gg/tournament/official-ssbu-alts-tournament
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-979077@calendriers-sport
+DTSTAMP:20261128T162644Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:🎮 第75回スマバトSP
+LOCATION:大東市\, 大阪府\, JP
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/75-
+ sp-1
+URL:https://www.start.gg/tournament/75-sp-1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-890795@calendriers-sport
+DTSTAMP:20260312T171801Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:🎮 Afterburner 2027
+LOCATION:Auburn\, IN\, US
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/aft
+ erburner-2027
+URL:https://www.start.gg/tournament/afterburner-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-978028@calendriers-sport
+DTSTAMP:20261124T104339Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:🎮 マエスマ'TOP#3 / Maesuma'TOP#3
+LOCATION:大阪市\, 大阪府\, JP
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/top
+ -3-maesuma-top-3
+URL:https://www.start.gg/tournament/top-3-maesuma-top-3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-921662@calendriers-sport
+DTSTAMP:20260611T052630Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:🎮 Let's Make BIG Moves 2027: Championship Edition
+LOCATION:New York\, NY\, US
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/let
+ -s-make-big-moves-2027-championship-edition
+URL:https://www.start.gg/tournament/let-s-make-big-moves-2027-championship-
+ edition
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-926731@calendriers-sport
+DTSTAMP:20260625T222817Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:🎮 Genesis X4
+LOCATION:San Jose\, CA\, US
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/gen
+ esis-x4
+URL:https://www.start.gg/tournament/genesis-x4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-971446@calendriers-sport
+DTSTAMP:20261103T081224Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:🎮 Avalon: Renaissance
+LOCATION:Coventry\, England\, GB
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/ava
+ lon-renaissance
+URL:https://www.start.gg/tournament/avalon-renaissance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-982651@calendriers-sport
+DTSTAMP:20261209T141738Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:🎮 九龍withスマバトFINAL
+LOCATION:泉佐野市\, 大阪府\, JP
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/wit
+ h-final
+URL:https://www.start.gg/tournament/with-final
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-944718@calendriers-sport
+DTSTAMP:20260819T195716Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:🎮 LVL UP EXPO 2027
+LOCATION:Las Vegas\, NV\, US
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/lvl
+ -up-expo-2027
+URL:https://www.start.gg/tournament/lvl-up-expo-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-975971@calendriers-sport
+DTSTAMP:20261117T103752Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:🎮 MomoCON 2027
+LOCATION:Atlanta\, GA\, US
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/mom
+ ocon-2027-5
+URL:https://www.start.gg/tournament/momocon-2027-5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startgg-957039@calendriers-sport
+DTSTAMP:20260923T223554Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:🎮 Get On My Level 2027 - Canadian Fighting Game Championships
+LOCATION:Mississauga\, ON\, CA
+DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/get
+ -on-my-level-2027-canadian-fighting-game-championships
+URL:https://www.start.gg/tournament/get-on-my-level-2027-canadian-fighting-
+ game-championships
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
