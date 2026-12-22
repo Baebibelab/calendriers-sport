@@ -7,18 +7,6 @@ X-WR-CALNAME:Smash Ultimate - majors
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:startgg-918666@calendriers-sport
-DTSTAMP:20260602T120619Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:🎮 Official SSBU ALTS Tournament
-LOCATION:US
-DESCRIPTION:Super Smash Bros. Ultimate\nhttps://www.start.gg/tournament/off
- icial-ssbu-alts-tournament
-URL:https://www.start.gg/tournament/official-ssbu-alts-tournament
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:startgg-979077@calendriers-sport
 DTSTAMP:20261128T162644Z
 DTSTART;VALUE=DATE:20261226
