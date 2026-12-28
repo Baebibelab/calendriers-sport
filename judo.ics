@@ -393,4 +393,15 @@ DESCRIPTION:Grand Slam\nhttps://www.ijf.org/competition/3389
 URL:https://www.ijf.org/competition/3389
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:ijf-3542@calendriers-sport
+DTSTAMP:20261228T111216Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271220
+SUMMARY:🥋 Tashkent World Judo Masters 2027
+LOCATION:Tashkent\, Uzbekistan
+DESCRIPTION:Masters\nhttps://www.ijf.org/competition/3542
+URL:https://www.ijf.org/competition/3542
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
